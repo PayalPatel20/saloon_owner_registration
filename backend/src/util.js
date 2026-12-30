@@ -1,0 +1,18 @@
+exports.errorMessage = (data, message = null, min = null, max = null) => ({
+  "string.base": message || `${data} must be a string`,
+  "number.base": message || `${data} must be a number`,
+  "boolean.base": message || `${data} must be true or false`,
+  "array.base": message || `${data} must be a list`,
+  "string.pattern.base": message || `${data} has an invalid format`,
+  "string.empty": message || `${data} can't be blank`,
+  "any.required": message || `${data} is required`,
+  "string.min": message || `${data} must be at least ${min} characters`,
+  "string.max": message || `${data} must be no more than ${max} characters`,
+  "number.min": message || `${data} must be at least ${min}`,
+  "number.max": message || `${data} must be no more than ${max}`,
+  "number.integer": message || `${data} must be a whole number`,
+  "string.email": message || `${data} must be a valid email address`,
+  "any.only": message || `${data} has an invalid value`,
+  "alternatives.match": message || `${data} has an invalid value`,
+  "object.unknown": message || `${data} is not allowed`,
+});
